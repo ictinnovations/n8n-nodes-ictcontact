@@ -26,7 +26,7 @@ export class IctContactApi implements ICredentialType {
 			placeholder: 'https://contact.example.com',
 			required: true,
 			description:
-				'Your ICTContact address without the /rest suffix. ICTDialer.com is the hosted edition of ICTContact, so use this credential for it too.',
+				'Your ICTContact address without the /rest suffix. ICTDialer.com and ICTBroadcast answer the same API, so use this credential for those too.',
 		},
 		{
 			displayName: 'Authentication',
@@ -57,7 +57,7 @@ export class IctContactApi implements ICredentialType {
 					authentication: ['apiToken'],
 				},
 			},
-			description: 'Find this in ICTContact under My Account, API Key',
+			description: 'Find this under My Account, API Key',
 		},
 		{
 			displayName: 'Username',

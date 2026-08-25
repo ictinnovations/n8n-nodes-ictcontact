@@ -2,7 +2,7 @@
 
 An n8n community node for [ICTContact](https://ictcontact.com), the contact centre and autodialer platform from [ICT Innovations](https://ictinnovations.com). Start and stop campaigns, pull results, load contacts and manage users straight from a workflow.
 
-The same node drives [ICTDialer.com](https://ictdialer.com), which is the hosted edition of ICTContact. Point the base URL at your account.
+The same node drives [ICTDialer.com](https://ictdialer.com), the hosted edition of ICTContact, and [ICTBroadcast](https://ictbroadcast.com). All three answer the same `/rest/<Method_Name>` API with the same method names, so one node covers them all. Point the base URL at your server.
 
 ## Install
 
@@ -65,12 +65,16 @@ Tested against n8n 1.x. Needs Node.js 20.15 or newer, which is what n8n itself r
 
 ## Related nodes
 
-- [n8n-nodes-ictbroadcast](https://www.npmjs.com/package/n8n-nodes-ictbroadcast) for [ICTBroadcast](https://ictbroadcast.com)
 - [n8n-nodes-ictcore](https://www.npmjs.com/package/n8n-nodes-ictcore) for [ICTFax](https://ictfax.com), [ICTPBX](https://ictpbx.com) and the [open source ICTDialer](https://github.com/ictinnovations/ictdialer)
+
+## ICTBroadcast users
+
+There used to be a separate `n8n-nodes-ictbroadcast` package. It is deprecated. ICTBroadcast exposes the identical API, so this node replaces it one for one: install `n8n-nodes-ictcontact`, set the base URL to your ICTBroadcast server, and every operation behaves the same.
 
 ## Links
 
 - [ICTContact REST API guide](https://www.ictcontact.com/using-rest-based-api-to-integrate-ictcontact-with-third-party-application-and-autodialer-automation/)
+- [ICTBroadcast REST API guide](https://www.ictbroadcast.com/using-rest-api-integrate-ictbroadcast-third-party-application-autodialer/)
 - [n8n community nodes docs](https://docs.n8n.io/integrations/community-nodes/)
 
 ## License

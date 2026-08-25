@@ -18,7 +18,7 @@ export class IctContact implements INodeType {
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',
-		description: 'Run ICTContact campaigns, users and contacts from a workflow',
+		description: 'Run ICTContact, ICTDialer and ICTBroadcast campaigns, users and contacts from a workflow',
 		defaults: {
 			name: 'ICTContact',
 		},

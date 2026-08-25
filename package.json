@@ -1,16 +1,18 @@
 {
   "name": "n8n-nodes-ictcontact",
-  "version": "0.1.6",
-  "description": "n8n community node for ICTContact and ICTDialer.com. Run campaigns, manage contacts and users from a workflow.",
+  "version": "0.1.7",
+  "description": "n8n community node for ICTContact, ICTDialer.com and ICTBroadcast. Run campaigns, manage contacts and users from a workflow.",
   "keywords": [
     "n8n-community-node-package",
     "n8n",
     "ictcontact",
     "ictdialer",
+    "ictbroadcast",
     "contact-center",
     "call-center",
     "auto-dialer",
     "predictive-dialer",
+    "voice-broadcast",
     "telephony",
     "voip",
     "asterisk"
