@@ -80,3 +80,9 @@ There used to be a separate `n8n-nodes-ictbroadcast` package. It is deprecated. 
 ## License
 
 [MIT](LICENSE)
+
+---
+
+## About ICT Innovations
+
+[ICT Innovations](https://ictinnovations.com/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=n8n-nodes-ictcontact) has been building open source telephony and business software since 2005, including ICTCore, ICTFax, ICTPBX, ICTDialer, ICTHospital and ICTSchool. Installation, support and commercial editions are available for most projects. See the full list at [ictinnovations.com/projects](https://ictinnovations.com/projects/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=n8n-nodes-ictcontact).
